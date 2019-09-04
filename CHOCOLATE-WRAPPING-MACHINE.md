@@ -3,6 +3,7 @@
 ***
 
  Products are not directly sold as they just finish the manufacturing. There are some process which are need to be done in a systematic manner. One of the main process is packaging. Every food item needs to be packaged after it is being ready! One such item is chocolate. As chocolate name makes us water mouthing let us discuss how is it packaged. Chocolate wrapping machines are designed to wrap chocolate inn a more efficient manner . Let us first discuss why there is a need of chocolate wrapping machine.Chocolate wrapping machine helps to wrap chocolates in more easy and swiftly. Chocolate wrapping machine produces chocolates packed in a attractive manner that makes more income and output. These machines also helps to reduce the manual work and maintains hygiene during packing. As wrapping is completely done by the machine it need to be regularly checked and should have low cost maintainence. Just look at some of wrapping machines pictures.
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/candy-packing-machine-500x500.png)
 
 ## Principle Of Chocolate wrapping machine
 
