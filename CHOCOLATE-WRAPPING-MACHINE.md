@@ -42,6 +42,7 @@ There are many different ways how to pack a chocolate. They are as follows
 5. Pleat Wrapping 
 
 6. Foil and band wrapping and many more..
+![CHOCOLATE WRAPPING MACHINE](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Universeller-Etikettierer_L.jpg)
 
 ## Stages in Chocolate Wrapping Machine
 · Single Stage Primary Wrapping
