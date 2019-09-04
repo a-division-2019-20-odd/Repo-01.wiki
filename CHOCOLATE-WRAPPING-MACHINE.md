@@ -99,6 +99,7 @@ The wrapping process comes to an end with the decoration of the wrappers.The pri
 
 _Step Six:_ Packaging the Chocolate
 As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.
+![CHOCOLATE WRAPPER MACHINE](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/PiCO-flow-wrap-machine-1.jpg)
 
 
 
