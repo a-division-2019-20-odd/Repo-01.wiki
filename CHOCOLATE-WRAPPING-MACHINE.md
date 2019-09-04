@@ -45,16 +45,16 @@ There are many different ways how to pack a chocolate. They are as follows
 ![CHOCOLATE WRAPPING MACHINE](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Universeller-Etikettierer_L.jpg)
 
 ## Stages in Chocolate Wrapping Machine
-· Single Stage Primary Wrapping
+· **Single Stage Primary Wrapping**
 It involves wrapping the chocolate in one or two packaging materials in one operation.
 Also, you can either use a fold wrapping machine or a horizontal flow wrapping machine.
 
-· Two Stage Primary Wrapping
+· **Two Stage Primary Wrapping**
 The two stage primary wrapping involves the use of two packaging materials.
 Apart from that, you will pass the chocolate through two consecutive wrapping steps either as multipacks or mono packs.
 To achieve this, you can use a fold wrapping machine to wrap the chocolate.
 
-· Secondary Wrapping
+· **Secondary Wrapping**
 Secondary wrapping is the wrapping of chocolate materials that already have a primary wrapper around them.
 
 The main secondary wrapping materials that you can use include:
@@ -69,36 +69,36 @@ In this case, you can either create a multipack or a mono pack.
 
 The main machines in use are the fold wrapping machines and the horizontal flow wrapping machines.
 
-· Tertiary Wrapping
+· **Tertiary Wrapping**
 The wrapping process involves placing the wrapped chocolates in open or closed carton trays or display cartons
 In this case, you will use a cartoning machine.
 
-· Final Wrapping
+· **Final Wrapping**
 This is the final stage of packaging before releasing the chocolate for dispatch to different locations.
 It involves the use of downstream equipment in the production chain such as shipping pallets or cartons.
 
 3.How actually a Chocolate wrapping machine works?
 In a complete production line, different types of machines performs different functions.
 
-_Step One: _Preparing the Main Ingredients
+__Step One: _Preparing the Main Ingredients_
 The main ingredients are the chocolate and the wrappers.In this case, the chocolate wrapping machine receives complete chocolate from the production line.At the same time, the chocolate wrappers are loaded on to wrapper hoppers.
 The machine should be proper working condition before switching it on.
 
-_Step Two:_ Wrapping the Chocolates
+__Step Two:_ Wrapping the Chocolates_
 There are different types of wrappers that you can use in the wrapping process.The wrapping process follows different wrapping stages. As chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
 
-_Step Three:_ Cutting the Chocolates Wrappers
+__Step Three:_ Cutting the Chocolates Wrappers_
 After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size according to size of chocolate and use the resource in an efficient manner and make a easy way . Meanwhile pointing that not much wrapper is wasted.
 After that it moves the wrapped chocolates on to the sealing stage.
 
-_Step Four:_ Sealing the Chocolate Wrappers
+__Step Four:_ Sealing the Chocolate Wrappers_
 At this point, the machine will automatically seal the loose ends of the chocolate wrappers.
 The sealing may be in form of laser heating, or the use of glue.Sealing is made such that not much heat makes damage of chocolate.
 
-_Step Five:_ Printing the Chocolate Wrappers
+__Step Five:_ Printing the Chocolate Wrappers_
 The wrapping process comes to an end with the decoration of the wrappers.The printers make different impressions and designs on the wrappers.It also includes the manufacturing and expiry dates on the wrappers. More attractive designs make the customer to buy that chocolate .Designing people can make the wrapper so attractive and can also include cartooning to have an easy notice to the children.
 
-_Step Six:_ Packaging the Chocolate
+__Step Six:_ Packaging the Chocolate_
 As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.
 ![CHOCOLATE WRAPPER MACHINE](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/PiCO-flow-wrap-machine-1.jpg)
 
