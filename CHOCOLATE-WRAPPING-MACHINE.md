@@ -16,7 +16,7 @@ energy into the system which will begin folding the foil. After the foil wrappin
 new bar is placed onto the loading point. As the recently wrapped bar is spun out of the machine,
 a gear will contact a gear track, causing the paper to be folded around the bar. The worker can
 then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
-![Chocolate Wrapping Machine](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Universeller-Etikettierer_L.jpg)
+
 
 
 
