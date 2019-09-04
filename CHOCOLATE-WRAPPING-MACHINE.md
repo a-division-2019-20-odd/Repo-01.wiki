@@ -16,7 +16,7 @@ energy into the system which will begin folding the foil. After the foil wrappin
 new bar is placed onto the loading point. As the recently wrapped bar is spun out of the machine,
 a gear will contact a gear track, causing the paper to be folded around the bar. The worker can
 then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
-![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Universeller-Etikettierer_L.jpg)
+![1](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Universeller-Etikettierer_L.jpg)
 
 
 
@@ -99,6 +99,7 @@ The wrapping process comes to an end with the decoration of the wrappers.The pri
 
 _Step Six:_ Packaging the Chocolate
 As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.
+
 
 
 
