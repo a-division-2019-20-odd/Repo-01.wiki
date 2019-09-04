@@ -3,18 +3,20 @@
 ***
 
  Products are not directly sold as they just finish the manufacturing. There are some process which are need to be done in a systematic manner. One of the main process is packaging. Every food item needs to be packaged after it is being ready! One such item is chocolate. As chocolate name makes us water mouthing let us discuss how is it packaged. Chocolate wrapping machines are designed to wrap chocolate inn a more efficient manner . Let us first discuss why there is a need of chocolate wrapping machine.Chocolate wrapping machine helps to wrap chocolates in more easy and swiftly. Chocolate wrapping machine produces chocolates packed in a attractive manner that makes more income and output. These machines also helps to reduce the manual work and maintains hygiene during packing. As wrapping is completely done by the machine it need to be regularly checked and should have low cost maintainence. Just look at some of wrapping machines pictures.
-         ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/candy-packing-machine-500x500.png)
+         
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/candy-packing-machine-500x500.png)
 
 ## Principle Of Chocolate wrapping machine
 
 
-***The machine is designed to require little to no training and decrease the wrapping time of
+ The machine is designed to require little to no training and decrease the wrapping time of
 the bars. First the bar is loaded into position with the foil and paper beneath it. The worker then
 spins the bar into the machine where the foil will be wrapped. The worker manually inputs
 energy into the system which will begin folding the foil. After the foil wrapping is completed, a
 new bar is placed onto the loading point. As the recently wrapped bar is spun out of the machine,
 a gear will contact a gear track, causing the paper to be folded around the bar. The worker can
 then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Universeller-Etikettierer_L.jpg)
 
 
 
@@ -30,11 +32,17 @@ then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
 
 There are many different ways how to pack a chocolate. They are as follows
 1. Banding
-2.Sleeve Wrapping
-3.Fold Wrapping
-4.Twist Wrapping
-4.Pleat Wrapping 
-5.Foil and band wrapping and many more..
+
+2. Sleeve Wrapping
+
+3. Fold Wrapping
+
+4. Twist Wrapping
+
+5. Pleat Wrapping 
+
+6. Foil and band wrapping and many more..
+
 ## Stages in Chocolate Wrapping Machine
 · Single Stage Primary Wrapping
 It involves wrapping the chocolate in one or two packaging materials in one operation.
