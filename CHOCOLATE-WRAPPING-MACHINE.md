@@ -200,11 +200,10 @@ Video References:
 -https://www.indiamart.com/proddetail/horizontal-flow-wrap-machine-1217355973.html
 
 
+# Need Statement:
 
+ 
 
- Problem Definition:
-
- Design a automatic Chocolate Wrapping Machine which is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
 |  S.No |    Questions asked by the desginer   |    Answers given by the client|
 |-------|--------------------------------------|-------------------------------|
 |1| What should be the size of the Machine? | Size should be 3*3*4 feet |
@@ -222,3 +221,115 @@ Video References:
 |13| How should the chocolate be wrapped ?| According to the algorithms given to it|
 |14| Should the Machine accept chocolate or paper first for wrapping process| First paper and then chocolate|
 |15| What should be the cost of the machine?| It should cost around 10000|
+
+
+## Objectives:
+
+
+
+
+
+
+
+
+
+## Constraints:
+ 
+
+
+
+
+
+
+
+
+ ## Functions:
+
+
+
+
+
+
+
+## Pair wise comparison Chart(PCC):
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
