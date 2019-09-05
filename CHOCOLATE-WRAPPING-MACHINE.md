@@ -2,20 +2,20 @@
 ## Introduction
 ***
 
- Products are not directly sold as they just finish the manufacturing. There are some process which are need to be done in a systematic manner. One of the main process is packaging. Every food item needs to be packaged after it is being ready! One such item is chocolate. As chocolate name makes us water mouthing let us discuss how is it packaged. Chocolate wrapping machines are designed to wrap chocolate inn a more efficient manner . Let us first discuss why there is a need of chocolate wrapping machine.Chocolate wrapping machine helps to wrap chocolates in more easy and swiftly. Chocolate wrapping machine produces chocolates packed in a attractive manner that makes more income and output. These machines also helps to reduce the manual work and maintains hygiene during packing. As wrapping is completely done by the machine it need to be regularly checked and should have low cost maintainence. Just look at some of wrapping machines pictures.
+ Products are not directly sold as they just finish the manufacturing. There are some process which are need to be done in a systematic manner. One of the main process is packaging. Every food item needs to be packaged after it is being ready! One such item is chocolate. As chocolate name makes us water mouthing, let us discuss how is it packaged. Chocolate wrapping machines are designed to wrap chocolate in a more efficient manner. Let us first discuss why there is a need of chocolate wrapping machine. Chocolate wrapping machine helps to wrap chocolates in more easy and swiftly. Chocolate wrapping machine produces chocolates packed in a attractive manner that makes more income and output. These machines also helps to reduce the manual work and maintains hygiene during packing. As wrapping is completely done by the machine it need to be regularly checked and should have low cost maintenance. Just look at some of wrapping machines pictures.
          
 ![Chocolate Wrapping Machine](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/candy-packing-machine-500x500.png)
 ![CHOCOLATE WRAPPING MACHINE](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/homemade-chocolate-packing-machine-2.jpg)
 ## Principle Of Chocolate wrapping machine
 
 
- The machine is designed to require little to no training and decrease the wrapping time of
+ The machine is designed to require little time of training and decrease the wrapping time of
 the bars. First the bar is loaded into position with the foil and paper beneath it. The worker then
 spins the bar into the machine where the foil will be wrapped. The worker manually inputs
 energy into the system which will begin folding the foil. After the foil wrapping is completed, a
-new bar is placed onto the loading point. As the recently wrapped bar is spun out of the machine,
+new bar is placed onto the loading point. As the recently wrapped bar is spin out of the machine,
 a gear will contact a gear track, causing the paper to be folded around the bar. The worker can
-then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
+then tape the paper and remove the fully wrapped bar. 
 
 
 
@@ -81,14 +81,14 @@ It involves the use of downstream equipment in the production chain such as ship
 In a complete production line, different types of machines performs different functions.
 
 __Step One: _Preparing the Main Ingredients_
-The main ingredients are the chocolate and the wrappers.In this case, the chocolate wrapping machine receives complete chocolate from the production line.At the same time, the chocolate wrappers are loaded on to wrapper hoppers.
+The main ingredients are the chocolate and the wrappers. In this case, the chocolate wrapping machine receives complete chocolate from the production line. At the same time, the chocolate wrappers are loaded on to wrapper hoppers.
 The machine should be proper working condition before switching it on.
 
 __Step Two:_ Wrapping the Chocolates_
-There are different types of wrappers that you can use in the wrapping process.The wrapping process follows different wrapping stages. As chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
+There are different types of wrappers that you can use in the wrapping process. The wrapping process follows different wrapping stages. As chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
 
 __Step Three:_ Cutting the Chocolates Wrappers_
-After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size according to size of chocolate and use the resource in an efficient manner and make a easy way . Meanwhile pointing that not much wrapper is wasted.
+After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size according to size of chocolate and use the resource in an efficient manner and make a easy way. Meanwhile pointing that not much wrapper is wasted.
 After that it moves the wrapped chocolates on to the sealing stage.
 
 __Step Four:_ Sealing the Chocolate Wrappers_
