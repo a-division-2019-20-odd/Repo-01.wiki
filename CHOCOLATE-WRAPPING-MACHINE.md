@@ -225,28 +225,25 @@ Video References:
 
 ## Objectives:
 
-
-
-
-
-
-
-
+- Machine should be Automatic
+- Machine should be hygiene and neat
+- Shape of chocolates to be inserted are triangle, rectangle and circle
+-Packing paper should be of foil paper
+- Machine should have fibre finished body
+- Colour of paper to be used for wrapping must be gold, pink or purple.
 
 ## Constraints:
+-Machine should be of size 2*2*2 Feet
+- Size of chocolate should be 5*5*5 cms
+- Weight of the machine should be 15 kgs
+- Cost of the machine should be Rs.10000
+- Company name to be printed on the front and rate on the back
+
  
-
-
-
-
-
-
-
-
  ## Functions:
 
-
-
+-The chocolate should be wrapped according to the algorithm given to it
+-And the machine should always accept paper and later chocolate
 
 
 
@@ -254,9 +251,9 @@ Video References:
 ## Pair wise comparison Chart(PCC):
 
  
-
-
-
+|          | Hygiene | Automatic | User Friendly | Cost Efficient|
+|----------|---------|-----------|---------------|----------------|
+|
 
 
 
