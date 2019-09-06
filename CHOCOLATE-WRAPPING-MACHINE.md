@@ -251,12 +251,12 @@ Video References:
 ## Pair wise comparison Chart(PCC):
 
  
-|          | Hygiene | Automatic | User Friendly | Cost Efficient|
-|----------|---------|-----------|---------------|----------------|
-|
-
-
-
+| Objectives| Hygiene | Automatic | User Friendly | Cost Efficient|
+|-----------|---------|-----------|---------------|----------------|
+| Hygiene| *** | 1 | 1 | 1 |
+| Automatic| 0 | ***| 1 | 1 |
+| Friendly | 0| 0 | ***| 0|
+| Affordable|0| 0 | 1 | ***|
 
 
 
