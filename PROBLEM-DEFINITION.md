@@ -19,3 +19,117 @@
 |13| How should the chocolate be wrapped ?| According to the algorithms given to it|
 |14| Should the Machine accept chocolate or paper first for wrapping process| First paper and then chocolate|
 |15| What should be the cost of the machine?| It should cost around 10000|
+
+
+## Objectives:
+
+- Machine should be Automatic
+- Machine should be hygiene and neat
+- Shape of chocolates to be inserted are triangle, rectangle and circle
+-Packing paper should be of foil paper
+- Machine should have fibre finished body
+- Colour of paper to be used for wrapping must be gold, pink or purple.
+
+## Constraints:
+-Machine should be of size 2*2*2 Feet
+- Size of chocolate should be 5*5*5 cms
+- Weight of the machine should be 15 kgs
+- Cost of the machine should be Rs.10000
+- Company name to be printed on the front and rate on the back
+
+ 
+ ## Functions:
+-The chocolate should be wrapped according to the algorithm given to it
+-And the machine should always accept paper and later chocolate
+
+
+
+
+## Pair wise comparison Chart(PCC):
+
+ 
+| Objectives| Hygiene | Automatic | User Friendly | Cost Efficient| Total|
+|-----------|---------|-----------|---------------|----------------|-----|
+| Hygiene| *** | 1 | 1 | 1 | 3|
+| Automatic| 0 | ***| 1 | 1 |2|
+| Friendly | 0| 0 | ***| 0|0|
+| Affordable|0| 0 | 1 | ***|1|
+
+
+
+Ranking the objectives:
+1. Hygiene
+2. Automatic
+3. Affordable
+4.  User-Friendly
+
+
+
+## Problem Definition:
+
+ Design a automatic Chocolate Wrapping Machine which is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
