@@ -67,7 +67,7 @@ Ranking the objectives:
 
 ## Problem Definition:
 
- Design a automatic Chocolate Wrapping Machine which is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
+    Design a automatic Chocolate Wrapping Machine which is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner with high output. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
 
 
 
