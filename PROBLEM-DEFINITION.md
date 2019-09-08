@@ -39,7 +39,8 @@
 
  
  ## Functions:
--The chocolate should be wrapped according to the algorithm given to it
+-The chocolate should be wrapped according to the algorithm given to it.
+
 -And the machine should always accept paper and later chocolate
 
 
