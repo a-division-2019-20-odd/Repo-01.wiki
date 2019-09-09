@@ -22,13 +22,12 @@
 
 
 ## Objectives v1.1:
-
+- Machine should be able to wrap and hold the chocolates firmly. 
 - Machine should be Automatic.
 - Machine should be hygiene and neat.
-- Shape of chocolates to be inserted are triangle, rectangle and circle.
--Packing paper should be of foil paper.
-- Machine should have fibre finished body.
-- Colour of paper to be used for wrapping must be gold, pink or purple.
+- Shape of chocolates to be inserted are pyramidal, cuboidal and cylindrical.
+- Packing paper should be of foil paper.
+- Colour of paper to be used for wrapping should be gold, pink or purple.
 
 ## Constraints:
 -Machine should be of size 2*2*2 Feet
@@ -49,26 +48,26 @@
 ## Pair wise comparison Chart(PCC) v1.2:
 
  
-| Objectives| Hygiene | Automatic | User Friendly | Cost Efficient| Total|
+| Objectives| Hygiene | Automatic | Wrapping | Affordable | Total|
 |-----------|---------|-----------|---------------|----------------|-----|
-| Hygiene| *** | 1 | 1 | 1 | 3|
-| Automatic| 0 | ***| 1 | 1 |2|
-| Friendly | 0| 0 | ***| 0|0|
-| Affordable|0| 0 | 1 | ***|1|
+| Hygiene| *** | 1 | 0 | 1 | 2|
+| Automatic| 0 | ***| 0 | 1 |1|
+| Wrapping| 1| 1 | ***| 1|3|
+| Affordable|0| 0 | 0| ***|0|
 
 
 
 Ranking the objectives:
-1. Hygiene
-2. Automatic
-3. Affordable
-4.  User-Friendly
+1. Wrapping
+2. Hygiene
+3. Automatic
+4. Affordable
 
 
 
 ## Problem Definition v1.3:
 
-Design a automatic Chocolate Wrapping Machine which is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner with high output. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
+Design a automatic Chocolate Wrapping Machine which is able to wrap the chocolate properly,hold it firmly and is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner with high output. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
 
 
 
