@@ -4,7 +4,7 @@
 
 |  S.No |    Questions asked by the desginer   |    Answers given by the client|
 |-------|--------------------------------------|-------------------------------|
-|1| What should be the size of the Machine? | Size should be 3**3**4feet |
+|1| What should be the size of the Machine? | Size should be 3*3*4feet |
 |2| Whether the machine should be automatic or Semi-automatic?| It should be Automatic|
 |3|Should machine be with electricity supply or Fuel-filling?| Both options should be  given|
 |4| Whether should be hygiene and neat? | It must be given first priority|
