@@ -39,7 +39,7 @@
 - The chocolate should be wrapped according to the algorithm given to it.
 - It should sense the input and dispense out according to shape of chocolate.
 - And the machine should always accept paper and later chocolate.
-
+- Machine should be able to select the shape of chocolate according to input given to it.
 
 
 
