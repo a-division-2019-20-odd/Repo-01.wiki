@@ -77,29 +77,6 @@ Design a automatic Chocolate Wrapping Machine which is User-friendly. The size s
 
 
 
-## Pair wise comparison Chart(PCC):
-
- 
-| Objectives| Hygiene | Automatic | User Friendly | Cost Efficient| Total|
-|-----------|---------|-----------|---------------|----------------|-----|
-| Hygiene| *** | 1 | 1 | 1 | 3|
-| Automatic| 0 | ***| 1 | 1 |2|
-| Friendly | 0| 0 | ***| 0|0|
-| Affordable|0| 0 | 1 | ***|1|
-
-
-
-Ranking the objectives:
-1. Hygiene
-2. Automatic
-3. Affordable
-4.  User-Friendly
-
-
-
-## Problem Definition:
-
- Design a automatic Chocolate Wrapping Machine which is User-friendly. The size should be approximately of 3*3*4 feet. Moreover the machine should be portable according to the needs of owner. The machine should be able to identify the chocolate size and even cut the paper required for it to wrap chocolate in more efficient manner . And moreover it should be running with electricity and as alternative it should be also be able to run on diesel. Machine should approximately wrap 100 chocolates per hour.
 
 ## Revised problem definition
 
