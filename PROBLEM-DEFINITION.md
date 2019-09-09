@@ -26,7 +26,6 @@
 - Machine should be Automatic.
 - Machine should be hygiene and neat.
 - Shape of chocolates to be inserted are pyramidal, cuboidal and cylindrical.
-- Packing paper should be of foil paper.
 - Colour of paper to be used for wrapping should be gold, pink or purple.
 
 ## Constraints:
