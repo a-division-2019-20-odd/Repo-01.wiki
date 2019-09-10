@@ -21,7 +21,7 @@
 
 
 ## Objectives v1.1:
-- Machine should be able to wrap and hold the chocolates firmly. 
+- Machine is able to wrap and hold the chocolates firmly. 
 - Machine should be semi-automatic.
 - Machine should be hygienic and neat.
 - Shape of chocolates to be inserted are pyramidal, cuboidal and cylindrical.
@@ -36,9 +36,11 @@
 
  
  ## Functions:
+- The Chocolate Wrapping Machine runs with source of electricity power.
 - The chocolate should be wrapped according to the algorithm given to it.
+- The machine is type of semi-automatic.
 - It should sense the input and dispense out according to shape of chocolate.
-- And the machine should always accept paper and later chocolate.
+- And the machine should always accept paper first and later chocolate.
 - Machine should be able to select the shape of chocolate according to input given to it.
 
 
