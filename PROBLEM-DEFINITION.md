@@ -25,7 +25,7 @@
 - Machine is semi-automatic.
 - Machine should be hygienic and neat.
 - Machine is to be expexted semi-adjustable between production runs 
-- Shape of chocolates to be inserted are pyramidal, cuboidal and cylindrical.
+- Shape of chocolates can be inserted are pyramidal, cuboidal and cylindrical.
 - Colour of paper to be used for wrapping should be gold, pink or purple.
 
 ## Constraints:
@@ -36,7 +36,7 @@
 - Weight of the machine should be 2 kgs
 - Cost of the machine should be Rs.4000
 - Machine shoudle of long durability
-
+- Machine should ensure packaging quality
 
  
  ## Functions:
@@ -45,6 +45,7 @@
 - The machine is type of semi-automatic.
 - It should sense the input and dispense out according to shape of chocolate.
 - And the machine should always accept paper first and later chocolate.
+- Machine wrappes chocolate more safely with manually kept labelled paper.
 - Machine should be able to select the shape of chocolate according to input given to it.
 - Reliably ensure product hygiene by eliminating hand contact with chocolates.
 
