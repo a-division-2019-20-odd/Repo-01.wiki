@@ -22,16 +22,20 @@
 
 ## Objectives v1.1:
 - Machine is able to wrap and hold the chocolates firmly. 
-- Machine should be semi-automatic.
+- Machine is semi-automatic.
 - Machine should be hygienic and neat.
+- Machine is to be expexted semi-adjustable between production runs 
 - Shape of chocolates to be inserted are pyramidal, cuboidal and cylindrical.
 - Colour of paper to be used for wrapping should be gold, pink or purple.
 
 ## Constraints:
-- Machine should be of size 2x2x2 Feet
-- Size of chocolate should be 3x3x3 cms
+- Machine should be of size 2x2x2 Feet.
+- Machine should be semi-automatic.
+- Size of chocolate should be 3x3x3 cms. 
+- Machine should support packaging of more then one shapes of chocolates.
 - Weight of the machine should be 2 kgs
 - Cost of the machine should be Rs.4000
+- Machine shoudle of long durability
 
 
  
