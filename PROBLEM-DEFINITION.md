@@ -67,7 +67,7 @@
 Ranking the objectives:
 1. Wrapping
 2. Hygiene
-3. Automatic
+3. Semi-automatic
 4. Affordable
 
 
