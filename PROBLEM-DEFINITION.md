@@ -64,10 +64,11 @@
 |Sensing and dispensing |1|1|1|1|***|4|
 
 Ranking the objectives:
-1. Wrapping
+1. Sensing and dispensing
 2. Hygiene
 3. Semi-automatic
-4. Affordable
+4. Wrapping
+5.Affordable
 
 
 
