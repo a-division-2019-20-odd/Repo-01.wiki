@@ -55,8 +55,8 @@
 ## Pair wise comparison Chart(PCC) v1.2:
 
  
-| Objectives| Hygiene | Semi-automatic | Wrapping | Affordable | Sensing and dispensing |
-|-----------|---------|----------------|----------|------------|------------------------|
+| Objectives| Hygiene | Semi-automatic | Wrapping | Affordable | Sensing and dispensing |Total|
+|-----------|---------|----------------|----------|------------|------------------------|------|
 | Hygiene| *** | 1 | 0 | 1 | 1|3|
 | Semi-automatic| 0 | ***| 0 | 1 |1|
 | Wrapping| 0| 1 | ***| 0|0|1|
