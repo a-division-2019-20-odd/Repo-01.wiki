@@ -57,12 +57,11 @@
  
 | Objectives| Hygiene | Semi-automatic | Wrapping | Affordable | Sensing and dispensing |Total|
 |-----------|---------|----------------|----------|------------|------------------------|------|
-| Hygiene| *** | 1 | 1| 1 | 1|4|
+| Hygiene| *** | 1 | 1| 1 | 0|3|
 | Semi-automatic| 0 | ***| 0 | 1 |1|2|
 | Wrapping| 0| 1 | ***| 0|0|1|
-| Affordable|0| 0 | 1| ***|1|1|3|
-|Sensing and dispensing |1|1|1|1|1|5|
-
+| Affordable|0| 0 | 0| ***|0|0|0|
+|Sensing and dispensing |1|1|1|1|***|4|
 
 Ranking the objectives:
 1. Wrapping
