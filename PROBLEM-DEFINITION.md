@@ -73,10 +73,19 @@ PCC( Pair wise comparision chart)
 - Machine should support packaging of more then one shapes of chocolates.
 - Weight of the machine should be 2 kgs
 - Cost of the machine should be Rs.4000
-- Machine shoudle of long durability
+- Machine should of long durability
 - Machine should ensure packaging quality
 
  
+## Revised Problem Definition:
+
+
+Design a chocolate wrapping for wrapping chocolate which should be best at sensing and dispensing,hygieniC. The machine should be semi-automatic and size should be restricted to 2*2*2 feet.Machine should weigh around 2 kgs , with more durability. The cost of the machine should not exceed Rs.4000
+
+
+
+
+
  ## Functions:
 - The Chocolate Wrapping Machine runs with source of electricity power.
 - The chocolate should be wrapped according to the algorithm given to it.
