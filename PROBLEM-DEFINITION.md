@@ -5,6 +5,23 @@
 |  S.No |    Questions asked by the desginer   |    Answers given by the client|
 |-------|--------------------------------------|-------------------------------|
 |1| What should be the size of the Machine? | Size should be 2x2x2 feet |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 |2| Whether the machine should be automatic or Semi-automatic?| It should be semi-automatic|
 |3| Should machine be with electricity supply or Fuel-filling?| Electricity supply|
 |4| Whether should be hygiene and neat? | It must be given first priority|
@@ -28,6 +45,44 @@
 - Shape of chocolates can be inserted are pyramidal, cuboidal and cylindrical.
 - Colour of paper to be used for wrapping should be gold, pink or purple.
 
+V.1.2  
+ 
+PCC( Pair wise comparision chart)
+
+| Objectives| Hygiene | Semi-automatic | Wrapping | Affordable | Sensing and dispensing |Total|
+|-----------|---------|----------------|----------|------------|------------------------|------|
+| Hygiene| *** | 1 | 1| 1 | 0|3|
+| Semi-automatic| 0 | ***| 0 | 1 |1|2|
+| Wrapping| 0| 1 | ***| 0|0|1|
+| Affordable|0| 0 | 0| ***|0|0|0|
+|Sensing and dispensing |1|1|1|1|***|4|
+
+
+
+## " Design a chocolate wrapping for wrapping chocolate which should be best at sensing and dispensing,hygienic,semi-automatic and it should be cost affordable"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Constraints:
 - Machine should be of size 2x2x2 Feet.
 - Machine should be semi-automatic.
@@ -47,28 +102,7 @@
 - And the machine should always accept paper first and later chocolate.
 - Machine wrappes chocolate more safely with manually kept labelled paper.
 - Machine should be able to select the shape of chocolate according to input given to it.
-- Reliably ensure product hygiene by eliminating hand contact with chocolates.
-
-
-
-
-## Pair wise comparison Chart(PCC) v1.2:
-
- 
-| Objectives| Hygiene | Semi-automatic | Wrapping | Affordable | Sensing and dispensing |Total|
-|-----------|---------|----------------|----------|------------|------------------------|------|
-| Hygiene| *** | 1 | 1| 1 | 0|3|
-| Semi-automatic| 0 | ***| 0 | 1 |1|2|
-| Wrapping| 0| 1 | ***| 0|0|1|
-| Affordable|0| 0 | 0| ***|0|0|0|
-|Sensing and dispensing |1|1|1|1|***|4|
-
-Ranking the objectives:
-1. Sensing and dispensing
-2. Hygiene
-3. Semi-automatic
-4. Wrapping
-5.Affordable
+- Reliably ensure product hygiene by eliminating hand contact with chocolates
 
 
 
