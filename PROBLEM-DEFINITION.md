@@ -80,7 +80,7 @@ PCC( Pair wise comparision chart)
 ## Revised Problem Definition:
 
 
-Design a chocolate wrapping for wrapping chocolate which should be best at sensing and dispensing,hygieniC. The machine should be semi-automatic and size should be restricted to 2*2*2 feet.Machine should weigh around 2 kgs , with more durability. The cost of the machine should not exceed Rs.4000
+####  "Design a chocolate wrapping for wrapping chocolate which should be best at sensing and dispensing,hygieniC. The machine should be semi-automatic and size should be restricted to 2*2*2 feet.Machine should weigh around 2 kgs , with more durability. The cost of the machine should not exceed Rs.4000."
 
 
 
