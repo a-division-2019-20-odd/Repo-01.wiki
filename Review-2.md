@@ -12,9 +12,9 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 |S.no| Inputs| Output| 
 |----|-------|-------|
-|1| Entering the code to start the machine| Detects the code to start the machine|
-|2| Supplying the machine with chocolate and the paper| Collects the chocolate and paper|
-|3| Writing the code to accept paper first and later the chocolate| Reading the code to perform function|
+ Detects the code to start the machine|
+|1| Supplying the machine with chocolate and the paper| Collects the chocolate and paper|
+|3| Writing code to accept paper first and later the chocolate| Reading the code to perform function|
 |4|  | Wrapping and dispensing the chocolate|
 
 
@@ -30,8 +30,16 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 ## Listing the functions
 
 |S.no||Functions|
-|1|Reading the code|
-|2|Validating the code|
-|3|Collecting the Chocolate and paper|
-|4| Reading the code for receiving paper and chocolate|
-|5|Validating the code
+|1| Supplying the chocolates and Paper|
+|2| Collecting the paper first and later chocolate|
+|3| Wrapping the chocolate|
+|4| Dispensing the chocolate|
+|5| Indicating the wrapped chocolate with sound|
+
+
+
+
+
+
+
+## Function Tree
