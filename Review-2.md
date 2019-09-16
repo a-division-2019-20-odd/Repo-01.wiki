@@ -5,3 +5,14 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 
 
+
+## Version 2.2 
+
+
+
+|S.no| Inputs| Output| 
+|----|-------|-------|
+|1| Entering the code to start the machine| Detects the code to start the machine|
+|2| Supplying the machine with chocolate and the paper| Collects the chocolate and paper|
+|3| Writing the code to accept paper first and later the chocolate| Reading the code to perform function|
+|4|  | Wrapping and dispensing the chocolate|
