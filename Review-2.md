@@ -23,3 +23,15 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 
 ![Black Box](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/expo1.png)
+
+## Version 2.3
+
+
+## Listing the functions
+
+|S.no||Functions|
+|1|Reading the code|
+|2|Validating the code|
+|3|Collecting the Chocolate and paper|
+|4| Reading the code for receiving paper and chocolate|
+|5|Validating the code
