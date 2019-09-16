@@ -16,3 +16,9 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 |2| Supplying the machine with chocolate and the paper| Collects the chocolate and paper|
 |3| Writing the code to accept paper first and later the chocolate| Reading the code to perform function|
 |4|  | Wrapping and dispensing the chocolate|
+
+
+
+## Black Box Model:
+
+
