@@ -14,8 +14,8 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 |----|-------|-------|
  Detects the code to start the machine|
 |1| Supplying the machine with chocolate and the paper| Collects the chocolate and paper|
-|3| Writing code to accept paper first and later the chocolate| Reading the code to perform function|
-|4|  | Wrapping and dispensing the chocolate|
+|2| Writing algorithm or code to accept paper first and later the chocolate| Reading the code to perform function|
+|3|  | Wrapping and dispensing the chocolate|
 
 
 
@@ -24,7 +24,7 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 ![Black Box](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/expo1.png)
 
-## Version 2.3
+## ## Version 2.3
 
 
 ## Listing the functions
@@ -40,6 +40,7 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 
 
+## Version 2.3.1
 
 
 ## Function Tree
