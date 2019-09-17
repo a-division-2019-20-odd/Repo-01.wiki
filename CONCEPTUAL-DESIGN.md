@@ -70,9 +70,14 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 
 
+## Version 2.3.3: Morphological Chart
 
 
 
-
-
-
+|S.No | Function| Mean 1| Mean 2| Mean 3| Mean 4|
+|-----|---------|-------|-------|-------|-------|
+|1| Supplying the ingredients| By Hand| Conveyor Belt| Arms of robotics|
+|2| Selecting paper and chocolate | Arms| Cylinders| 
+|3|Chocolate Wrapping| Glue| Sealing| Adhesives|
+|4| Indication of process being completed| Alarm| Buzzer| LED lights| Beep sound|
+|5| Conveyor Belt| Robotic arm|
