@@ -12,7 +12,6 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 |S.no| Inputs| Output| 
 |----|-------|-------|
- Detects the code to start the machine|
 |1| Supplying the machine with chocolate and the paper| Collects the chocolate and paper|
 |2| Writing algorithm or code to accept paper first and later the chocolate| Reading the code to perform function|
 |3|  | Wrapping and dispensing the chocolate|
@@ -78,6 +77,6 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 |-----|---------|-------|-------|-------|-------|
 |1| Supplying the ingredients| By Hand| Conveyor Belt| Arms of robotics|
 |2| Selecting paper and chocolate | Arms| Cylinders| 
-|3|Chocolate Wrapping| Glue| Sealing| Adhesives|
+|3|Chocolate Wrapping| Glue| Sealing| Heating to some extent |
 |4| Indication of process being completed| Alarm| Buzzer| LED lights| Beep sound|
 |5| Dispensing the chocolate |Conveyor Belt| Robotic arm|
