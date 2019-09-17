@@ -80,4 +80,4 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 |2| Selecting paper and chocolate | Arms| Cylinders| 
 |3|Chocolate Wrapping| Glue| Sealing| Adhesives|
 |4| Indication of process being completed| Alarm| Buzzer| LED lights| Beep sound|
-|5| Conveyor Belt| Robotic arm|
+|5| Dispensing the chocolate |Conveyor Belt| Robotic arm|
