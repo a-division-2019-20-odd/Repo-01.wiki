@@ -90,3 +90,8 @@ Design a semi-automatic Chocolate Wrapping Machine which is able to wrap the cho
 
 
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/111.jpeg)
+
+
+
+
+![By Harshith](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/112.jpeg)
