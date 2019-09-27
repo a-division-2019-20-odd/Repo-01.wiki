@@ -24,7 +24,7 @@
 |-------------------|--------------------|-------------------|--------------------|--------------------|
 | Semi-automatic      |               |               |               |               |
 |  Safety       |               |               |               |               |
-| Easy Of Use      |               |               |               |               |
+| Easy To Use      |               |               |               |               |
 |  Portabity  |               |               |               |               |    
 | Cost              |               |               |               |               |
 | +Score            |               |               |               |               |
@@ -37,21 +37,21 @@
 |-----------------|-----------|---------------|----------------|   
 |  **1.**         | Semi-automatic |           |               |
 |                 | Safety  |                |                 |
-|                 | Easy Of Use |            |                 |
+|                 | Easy To Use |            |                 |
 |                 | Protability |            |                 |
 |                 | Cost        |            |                 |
 |  **2.**        | Semi-automatic   |        |                 |          
 |                | Safety |                 |                  |
-|                | Easy Of Use |            |                  |
+|                | Easy To Use |            |                  |
 |                | Protability |            |                 |
 |                |   Cost      |            |                 |
 |  **3.**        | Semi-automatic  |         |                |          
 |                | Safety |                  |                |
-|                | Easy Of Use |            |                 |
+|                | Easy To Use |            |                 |
 |               | Protability |              |                |
 |                | Cost        |             |                |
 |  **4.**        | Semi-automatic   |               |               |          
 |                | Safety |              |               |
-|                | Easy Of Use |              |               |
+|                | Easy To Use |              |               |
 |               | Protability |            |            |
 |                | Cost        |                 |            |
