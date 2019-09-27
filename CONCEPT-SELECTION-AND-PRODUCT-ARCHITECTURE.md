@@ -38,3 +38,13 @@
 |                | Protability |            |               |
 |               | Use Of Standard Codes |            |            |
 |                | Cost        |                 |            |
+|  **3.**          | Safety                        |          |          
+|                | Easy Of Use |            |               |
+|                | Protability |            |               |
+|               | Use Of Standard Codes |            |            |
+|                | Cost        |                 |            |
+|  **4.**          | Safety                        |          |          
+|                | Easy Of Use |            |               |
+|                | Protability |            |               |
+|               | Use Of Standard Codes |            |            |
+|                | Cost        |                 |            |
