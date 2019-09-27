@@ -1,11 +1,20 @@
- **1. Weights assigned to prioritized objectives**
+ **IDENTIFIED OBJECTIVES**
+
+| Sl. No.| **Objectives** | 
+|        |----------------|
+|  1.    | Semi-automatic | 
+|  2.    | Safety         |               
+|  3.    | Easy To Use    |               
+|  4.    | Portability    |               
+|  5.    | Cost           |               
+
 
 | **Objectives** | **Weightage** |
 |----------------|---------------|
+| Semi-automatic |               |
 | Safety         |               |
 | Easy To Use    |               |
 | Portability    |               |
-| Use Of Standard Parts |               |
 | Cost           |               |
 
 
@@ -13,10 +22,10 @@
 
 | **Objectives**  | **Design Idea 1** | **Design Idea 2** | **Design Idea 3**  | **Design Idea 4**  |
 |-------------------|--------------------|-------------------|--------------------|--------------------|
-| Safety          |               |               |               |               |
-| Easy Of Use     |               |               |               |               |
-| Portabity       |               |               |               |               |
-| Use Of  Standard Code |               |               |               |               |    
+| Semi-automatic      |               |               |               |               |
+|  Safety       |               |               |               |               |
+| Easy Of Use      |               |               |               |               |
+|  Portabity  |               |               |               |               |    
 | Cost              |               |               |               |               |
 | +Score            |               |               |               |               |
 | -Score             |               |               |               |               |
