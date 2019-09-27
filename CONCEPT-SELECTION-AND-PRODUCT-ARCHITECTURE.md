@@ -16,8 +16,7 @@
 | Safety          |               |               |               |               |
 | Easy Of Use     |               |               |               |               |
 | Portabity       |               |               |               |               |
-| Use Of            |               |               |               |               |    
- Standard Codes 
+| Use Of  Standard Code |               |               |               |               |    
 | Cost              |               |               |               |               |
 | +Score            |               |               |               |               |
 | -Score             |               |               |               |               |
