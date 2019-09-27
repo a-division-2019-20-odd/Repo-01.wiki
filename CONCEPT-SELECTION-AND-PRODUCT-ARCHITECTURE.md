@@ -1,7 +1,7 @@
  **IDENTIFIED OBJECTIVES**
 
 | Sl. No.| **Objectives** | 
-|        |----------------|
+|--------|----------------|
 |  1.    | Semi-automatic | 
 |  2.    | Safety         |               
 |  3.    | Easy To Use    |               
