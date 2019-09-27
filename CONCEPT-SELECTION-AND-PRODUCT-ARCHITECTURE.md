@@ -35,23 +35,23 @@
 
 | Design Idea No. | Objective |  Score given  | Justification |
 |-----------------|-----------|---------------|----------------|   
-|  **1.**           | Safety    |             |               |
-|                | Easy Of Use |            |               |
-|                | Protability |            |               |
-|               | Use Of Standard Codes |            |            |
-|                | Cost        |                 |            |
-|  **2.**          | Safety                        |          |          
-|                | Easy Of Use |            |               |
-|                | Protability |            |               |
-|               | Use Of Standard Codes |            |            |
-|                | Cost        |                 |            |
-|  **3.**          | Safety                        |          |          
-|                | Easy Of Use |            |               |
-|                | Protability |            |               |
-|               | Use Of Standard Codes |            |            |
-|                | Cost        |                 |            |
-|  **4.**          | Safety                        |          |          
-|                | Easy Of Use |            |               |
-|                | Protability |            |               |
-|               | Use Of Standard Codes |            |            |
+|  **1.**         | Semi-automatic |           |               |
+|                 | Safety  |                |                 |
+|                 | Easy Of Use |            |                 |
+|                 | Protability |            |                 |
+|                 | Cost        |            |                 |
+|  **2.**        | Semi-automatic   |        |                 |          
+|                | Safety |                 |                  |
+|                | Easy Of Use |            |                  |
+|                | Protability |            |                 |
+|                |   Cost      |            |                 |
+|  **3.**        | Semi-automatic  |         |                |          
+|                | Safety |                  |                |
+|                | Easy Of Use |            |                 |
+|               | Protability |              |                |
+|                | Cost        |             |                |
+|  **4.**        | Semi-automatic   |               |               |          
+|                | Safety |              |               |
+|                | Easy Of Use |              |               |
+|               | Protability |            |            |
 |                | Cost        |                 |            |
