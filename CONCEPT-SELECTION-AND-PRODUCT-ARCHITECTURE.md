@@ -5,8 +5,7 @@
 | Safety         |               |
 | Easy To Use    |               |
 | Portability    |               |
-| Use Of Standard|               |
- parts 
+| Use Of Standard Parts |               |
 | Cost           |               |
 
 
