@@ -41,22 +41,22 @@
 |  **1.**         | Semi-automatic |      18     |               |
 |                 | Safety  |               8 |                 |
 |                 | Easy To Use |            -12|                 |
-|                 | Protability |           4 |                 |
+|                 | Portability |           4 |                 |
 |                 | Cost        |            -10|                 |
-|  **2.**        | Semi-automatic   |      18  |       It is because chocolates can be           |          
-|                | Safety |              -16   |                  |
-|                | Easy To Use |         6   |                  |
-|                | Protability |          -8  |                 |
-|                |   Cost      |            10|                 |
+|  **2.**        | Semi-automatic   |      18  |       It is because chocolates can be  easily wrapped after major part is wrapped         |          
+|                | Safety |              -16   |            Chances that cutter  may hit or damage the fingers while collecting chocolate     |
+|                | Easy To Use |         6   |       Its easy as machine wraps chocolate along the conveyor belt and only the chocolates must be inserted           |
+|                | Portability |          -8  |         The machine is heavy |
+|                |   Cost      |            10|          Its cost-Effective       |
 |  **3.**        | Semi-automatic  |         **|                |          
 |                | Safety |              **    |                |
 |                | Easy To Use |           ** |                 |
-|               | Protability |              **|                |
+|               | Portability |              **|                |
 |                | Cost        |            ** |                |
 |  **4.**        | Semi-automatic   |         -9      |               |          
 |                | Safety |         16     |               |
 |                | Easy To Use |          6    |               |
-|               | Protability |            -8|            |
+|               | Portability |            -8|            |
 |               | Cost        |           5      |            |
 
 
