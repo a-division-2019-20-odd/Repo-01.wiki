@@ -67,6 +67,9 @@
 ## According to the scores given  to the conceptual designs in pugh chart, Design 1 is most appropriate for chocolate Wrapping.
 
 
+
+
+
 # 5.Clustering of Subfunctions and functions in glass box/Function tree.
 
 
