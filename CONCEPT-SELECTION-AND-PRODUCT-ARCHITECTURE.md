@@ -114,7 +114,7 @@ Interaction Details:
   
 **WRAPPING OF CHOCOLATES** 
 
-| Interaction |  Adding|Storing| Indication |
+| Interaction |  Adding| Wrapping| Indication |
 |-------------|--------|---------|------------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | Yes | No |
@@ -123,7 +123,7 @@ Interaction Details:
 
 **STORING OF WRAPPED CHOCOLATE**
 
-| Interaction | Adding | Wrapping| Indication |
+| Interaction | Adding | Storing | Indication |
 |-------------|--------|----------|------------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | No | Yes |
@@ -132,7 +132,7 @@ Interaction Details:
 
 **INDICATION OF PROCESS COMPLETION**
 
-| Interaction | Adding | Wrapping | Storing |
+| Interaction | Adding | Storing  | Indication|
 |-------------|--------|----------|---------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | Yes | No | No |
