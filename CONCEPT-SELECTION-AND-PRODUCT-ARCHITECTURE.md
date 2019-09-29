@@ -74,3 +74,29 @@
 
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Concept%20Architecture.png)
 
+
+
+
+# 6.Identified List of Subsystems
+
+| SI.No.| Subsystem Name|
+|-------|---------------|
+|1| Insertion and sensing of the chocolate|
+|2|Chocolate Wrapping |
+|3|Collection of wrapped chocolates |
+|4| Indication of Process completion|
+
+
+
+
+# 7.System Interactions Details( For above subsystems)
+ 
+Interaction Details:
+
+## 1.Material Interaction: Some solid materials and other packing materials flow through one subsystem to another.
+
+## 2.Energy Interaction:Some of energy interactions are acting between one subsystem and the other.( Electrical energy in the one subsystem is converted into mechanical energy where work is being done)
+
+## 3.Data Interactions: Signals used between one subsystem to another will help the packing of chocolate in a systematic way. However the signals of one subsystem are linked with each other.
+
+## 4.Special Interactions: These are physical connections Between one subsystem to another that defines the whole Machine. 
