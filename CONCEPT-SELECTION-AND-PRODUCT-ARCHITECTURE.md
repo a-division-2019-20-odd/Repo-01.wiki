@@ -112,7 +112,7 @@ Interaction Details:
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No |
   
-**CRUSHING OF CUPS 
+**CRUSHING OF CUPS** 
 
 | Interaction | Adding | Storing | Indication |
 |-------------|--------|---------|------------|
