@@ -99,4 +99,42 @@ Interaction Details:
 
 ## 3.Data Interactions: Signals used between one subsystem to another will help the packing of chocolate in a systematic way. However the signals of one subsystem are linked with each other.
 
-## 4.Special Interactions: These are physical connections Between one subsystem to another that defines the whole Machine. 
+## 4.Special Interactions: These are physical connections Between one subsystem to another that defines the whole Machine.
+
+# 8.System Interaction details table(for all the subsystems)
+ 
+ **ADDITION OF CUPS**
+
+| Interaction | Crushing | Storing | Indication |
+|*************|**********|*********|************|
+| Energy interaction | Yes | No | No |
+| Data interaction | Yes | No | No |
+| Material interaction | Yes | Yes | No |
+| Spatial interaction | Yes | Yes | No |
+  
+**CRUSHING OF CUPS 
+
+| Interaction | Adding | Storing | Indication |
+|*************|**********|*********|************|
+| Energy interaction | Yes | Yes | No |
+| Data interaction | No | Yes | No |
+| Material interaction | Yes | Yes | No |
+| Spatial interaction | Yes | Yes | No | 
+
+**STORING OF CUPS**
+
+| Interaction | Adding | Crushing | Indication |
+|*************|**********|*********|************|
+| Energy interaction | Yes | Yes | No |
+| Data interaction | No | No | Yes |
+| Material interaction | Yes | Yes | No |
+| Spatial interaction | Yes | Yes | No |
+
+**INDICATION**
+
+| Interaction | Adding | Crushing | Storing |
+|*************|**********|*********|************|
+| Energy interaction | Yes | Yes | No |
+| Data interaction | Yes | No | No |
+| Material interaction | No | No | Yes |
+| Spatial interaction | No | No | No |
