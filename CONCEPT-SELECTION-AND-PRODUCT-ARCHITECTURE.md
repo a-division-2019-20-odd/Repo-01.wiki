@@ -115,7 +115,7 @@ Interaction Details:
 **CRUSHING OF CUPS 
 
 | Interaction | Adding | Storing | Indication |
-|*************|**********|*********|************|
+|*************|********|*********|************|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | Yes | No |
 | Material interaction | Yes | Yes | No |
@@ -124,7 +124,7 @@ Interaction Details:
 **STORING OF CUPS**
 
 | Interaction | Adding | Crushing | Indication |
-|*************|**********|*********|************|
+|*************|********|**********|************|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | No | Yes |
 | Material interaction | Yes | Yes | No |
@@ -133,7 +133,7 @@ Interaction Details:
 **INDICATION**
 
 | Interaction | Adding | Crushing | Storing |
-|*************|**********|*********|************|
+|*************|********|**********|*********|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | Yes | No | No |
 | Material interaction | No | No | Yes |
