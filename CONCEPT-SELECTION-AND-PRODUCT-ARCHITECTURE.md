@@ -48,11 +48,11 @@
 |                | Easy To Use |         6   |       Its easy as machine wraps chocolate along the conveyor belt and only the chocolates must be inserted           |
 |                | Portability |          -8  |         The machine is heavy |
 |                |   Cost      |            10|          Its cost-Effective       |
-|  **3.**        | Semi-automatic  |         **|                |          
-|                | Safety |              **    |                |
-|                | Easy To Use |           ** |                 |
-|               | Portability |              **|                |
-|                | Cost        |            ** |                |
+|  **3.**        | Semi-automatic  |         **|      Datum          |          
+|                | Safety |              **    |           Datum     |
+|                | Easy To Use |           ** |                 Datum|
+|               | Portability |              **|            Datum    |
+|                | Cost        |            ** |            Datum    |
 |  **4.**        | Semi-automatic   |         -9      |               |          
 |                | Safety |         16     |               |
 |                | Easy To Use |          6    |               |
@@ -103,36 +103,36 @@ Interaction Details:
 
 # 8.System Interaction details table(for all the subsystems)
  
- **ADDITION OF CUPS**
+ **ADDITION OF CHOCOLATES**
 
-| Interaction | Crushing | Storing | Indication |
+| Interaction | Adding   |  Storing | Indication |
 |-------------|----------|---------|------------|
 | Energy interaction | Yes | No | No |
 | Data interaction | Yes | No | No |
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No |
   
-**CRUSHING OF CUPS** 
+**WRAPPING OF CHOCOLATES** 
 
-| Interaction | Adding | Storing | Indication |
+| Interaction |  Adding|Storing| Indication |
 |-------------|--------|---------|------------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | Yes | No |
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No | 
 
-**STORING OF CUPS**
+**STORING OF WRAPPED CHOCOLATE**
 
-| Interaction | Adding | Crushing | Indication |
+| Interaction | Adding | Wrapping| Indication |
 |-------------|--------|----------|------------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | No | Yes |
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No |
 
-**INDICATION**
+**INDICATION OF PROCESS COMPLETION**
 
-| Interaction | Adding | Crushing | Storing |
+| Interaction | Adding | Wrapping | Storing |
 |-------------|--------|----------|---------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | Yes | No | No |
