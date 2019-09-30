@@ -53,11 +53,11 @@
 |                | Easy To Use |          * |                 Datum|
 |               | Portability |          *   |            Datum    |
 |                | Cost        |         *   |            Datum    |
-|  **4.**        | Semi-automatic   |         -9      |               |          
-|                | Safety |         16     |               |
-|                | Easy To Use |          6    |               |
-|               | Portability |            -8|            |
-|               | Cost        |           5      |            |
+|  **4.**        | Semi-automatic   |         -9      |  The machine is totally automatic as chocolate gets wrapped on its own so cannot be used as semi-automatic  |          
+|                | Safety |         16     |  Machine is safe for the operators and don't cause any harmness to the desired product |
+|                | Easy To Use |          6    | Conceptual machine is user-friendly, almost easy to use and less training is required to operate |
+|               | Portability |            -8|  The machine is very heavy and portability is low          |
+|               | Cost        |           5      |      Its cost-Effective        |
 
 
 # 4.Selected Design
