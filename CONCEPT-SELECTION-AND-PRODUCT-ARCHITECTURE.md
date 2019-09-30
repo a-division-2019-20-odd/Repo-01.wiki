@@ -48,11 +48,11 @@
 |                | Easy To Use |         6   |       Its easy as machine wraps chocolate along the conveyor belt and only the chocolates must be inserted           |
 |                | Portability |          -8  |         The machine is heavy |
 |                |   Cost      |            10|          Its cost-Effective       |
-|  **3.**        | Semi-automatic  |         **|      Datum          |          
-|                | Safety |              **    |           Datum     |
-|                | Easy To Use |           ** |                 Datum|
-|               | Portability |              **|            Datum    |
-|                | Cost        |            ** |            Datum    |
+|  **3.**        | Semi-automatic  |         5 |      Datum          |          
+|                | Safety |              -8    |           Datum     |
+|                | Easy To Use |           4 |                 Datum|
+|               | Portability |          6    |            Datum    |
+|                | Cost        |         -8   |            Datum    |
 |  **4.**        | Semi-automatic   |         -9      |               |          
 |                | Safety |         16     |               |
 |                | Easy To Use |          6    |               |
