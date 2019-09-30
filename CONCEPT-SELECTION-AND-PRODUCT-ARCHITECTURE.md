@@ -25,14 +25,14 @@
 
 | **Objectives**  | **Design Idea 1** | **Design Idea 2** | **Design Idea 3**  | **Design Idea 4**  |
 |-----------------|-----------------|----------------|--------------------|--------------------|
-| Semi-automatic      |        ++       |     ++          |       ++   |          -     |
-|  Safety       |              + |             --  |       --  |             ++  |
-| Easy To Use      |            --   |           +    |        +      |           +    |
-|  Portabity  |            +   |          -     |         -- |             --  |    
-| Cost              |       --        |          ++     |      -        |        +       |
-| +Score            |        30       |     34        |         28      |    27        |
-| -Score             |           -14    |    -20           |        -15     |       -17        |
-| Total              |           16    |         14      |              13 |         10      |
+| Semi-automatic      |        ++       |     ++          |       Datum   |          -     |
+|  Safety       |              + |             --  |       Datum  |             ++  |
+| Easy To Use      |            --   |           +    |        Datum      |           +    |
+|  Portabity  |            +   |          -     |         Datum |             --  |    
+| Cost              |       --        |          ++     |      Datum       |        +       |
+| +Score            |        30       |     34        |         Datum      |    27        |
+| -Score             |           -14    |    -20           |        Datum|       -17        |
+| Total              |           16    |         14      |              Datum |         10      |
 
 # **3. Justification of Pugh chart**
 
