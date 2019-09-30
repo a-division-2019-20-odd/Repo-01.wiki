@@ -37,11 +37,9 @@
 # **3. Justification of Pugh chart**
 
 | Design Idea No. | Objective |  Score given  | Justification |
-|-----------------|-----------|---------------|----------------|   
+|-----------------|-----------|---------------|---------------|   
 |  **1.**         | Semi-automatic |      18     |    The wrapping sheets are manually placed in the machine while the chocolates are dispensed automatically |
-|                 | Safety  |               8 |   
-
-As the process completes in the machine there is no chance of physical damage              |
+|                 | Safety  |               8 |   As the process completes in the machine there is no chance of physical damage   |
 |                 | Easy To Use |            -12|  As the process completes in the machine there is no chance of physical damage               |
 |                 | Portability |           4 |  As the size of machine is 2X2 it makes portable for the user               |
 |                 | Cost        |            -10| As there are 3 dipensers and its mechanism it enchances the cost of production increases  |
