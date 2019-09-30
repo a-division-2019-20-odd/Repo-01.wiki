@@ -38,11 +38,13 @@
 
 | Design Idea No. | Objective |  Score given  | Justification |
 |-----------------|-----------|---------------|----------------|   
-|  **1.**         | Semi-automatic |      18     |               |
-|                 | Safety  |               8 |                 |
-|                 | Easy To Use |            -12|                 |
-|                 | Portability |           4 |                 |
-|                 | Cost        |            -10|                 |
+|  **1.**         | Semi-automatic |      18     |    The wrapping sheets are manually placed in the machine while the chocolates are dispensed automatically |
+|                 | Safety  |               8 |   
+
+As the process completes in the machine there is no chance of physical damage              |
+|                 | Easy To Use |            -12|  As the process completes in the machine there is no chance of physical damage               |
+|                 | Portability |           4 |  As the size of machine is 2X2 it makes portable for the user               |
+|                 | Cost        |            -10| As there are 3 dipensers and its mechanism it enchances the cost of production increases  |
 |  **2.**        | Semi-automatic   |      18  |       It is because chocolates can be  easily wrapped after major part is wrapped         |          
 |                | Safety |              -16   |            Chances that cutter  may hit or damage the fingers while collecting chocolate     |
 |                | Easy To Use |         6   |       Its easy as machine wraps chocolate along the conveyor belt and only the chocolates must be inserted           |
