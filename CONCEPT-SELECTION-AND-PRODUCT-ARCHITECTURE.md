@@ -144,3 +144,20 @@ Interaction Details:
 | Data interaction | Yes | No | No |
 | Material interaction | No | No | Yes |
 | Spatial interaction | No | No | No |
+
+
+
+
+
+
+
+
+
+
+# 9. Functional Tree vs Component Hierarchy
+
+
+| Functions | Components |
+|-----------|------------|
+| TURNING ON THE MACHINE| |
+| - 
