@@ -157,7 +157,4 @@ Interaction Details:
 # 9. Functional Tree vs Component Hierarchy
 
 
-| Functions | Components |
-|-----------|------------|
-| TURNING ON THE MACHINE| |
-| - 
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Screenshot%20(1).png)
