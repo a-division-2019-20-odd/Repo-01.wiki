@@ -10,6 +10,9 @@
 FLOW CHART
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Screenshot%20(3).png)
 
+BILL OF MATERIAL
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Screenshot%20(4).png)
+
 
 
 
