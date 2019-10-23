@@ -24,3 +24,12 @@
 
 ##  Bill of Materials
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/PowerPoint%20Slide%20Show%20-%20%5BEXploration%20bill%20of%20materials%5D%2021-10-2019%2020_23_58.png)
+
+
+
+
+
+##  Circuit Diagram
+
+
+
