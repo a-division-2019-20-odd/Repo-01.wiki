@@ -7,6 +7,9 @@
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/6.png)
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/7.png)
 
+FLOW CHART
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Screenshot%20(3).png)
+
 
 
 
