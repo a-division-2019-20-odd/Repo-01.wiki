@@ -32,4 +32,4 @@
 ##  Circuit Diagram
 
 
-
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/circuit%20diagram.PNG)
