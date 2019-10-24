@@ -39,3 +39,4 @@
 
 
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/circuit%20diagram.PNG)
+![Screenshot (2)](https://user-images.githubusercontent.com/54519523/67463324-d86ea780-f65e-11e9-9771-88e4111965ed.png)
