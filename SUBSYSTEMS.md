@@ -42,6 +42,10 @@
 ## MACHINE BODY
 ![5](https://user-images.githubusercontent.com/54519523/67465141-3e106300-f662-11e9-90ba-8a90d37d25e5.jpg)
 
+![3](https://user-images.githubusercontent.com/54519523/67465299-89c30c80-f662-11e9-80c7-9bcbb29a02dd.jpg)
+
+![2](https://user-images.githubusercontent.com/54519523/67465357-a2332700-f662-11e9-97c1-ab31112986b7.jpg)
+
 ![4](https://user-images.githubusercontent.com/54519523/67465190-51bbc980-f662-11e9-8c81-e6f9a4ddc2db.jpg)
 ![6](https://user-images.githubusercontent.com/54519523/67465081-1e793a80-f662-11e9-97ad-7ee4baa73f68.jpg)
 ![7](https://user-images.githubusercontent.com/54519523/67464508-0ead2680-f661-11e9-993f-37b59ee47b06.jpg)
