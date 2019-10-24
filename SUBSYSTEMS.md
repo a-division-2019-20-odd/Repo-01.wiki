@@ -13,6 +13,9 @@
 ## BILL OF MATERIAL
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Screenshot%20(4).png)
 
+## CIRCUIT
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/circuit..........png)
+
 
 
 
