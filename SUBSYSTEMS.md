@@ -1,6 +1,7 @@
 ## PROTOTYPE
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/PROTOTYPE1.png)
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/PROTOTYPE12.png)
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/PROTOTYPE13.png)
 
 
 ## 1. CONVEYOR BELT 
