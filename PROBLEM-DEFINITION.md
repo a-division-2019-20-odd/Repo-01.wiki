@@ -8,13 +8,13 @@
 |2| Whether the machine should be automatic or Semi-automatic?| It should be semi-automatic|
 |3| Should machine be with electricity supply or Fuel-filling?| Electricity supply|
 |4| Whether should be hygiene and neat? | It must be given first priority|
-|5| What shape of chocolates should be inserted?| pyramidal, cuboidal and cylindrical |
+|5| What shape of chocolates should be inserted?| cyclendrical |
 |6| What type of paper should be used?| Foil paper|
-|7| Size of chocolates to be inserted?| It should be of 3x3x3 cms|
+|7| Size of chocolates to be inserted?| It should be of 1x1x1 cms|
 |8| What material should the machine be made up of?| Machine should have fibre finished body|
 |9| What should be the weight of the machine?| It should weigh around 2 kgs|
-|10|What should be the color of machine?| White or Blue|
-|11|What colour of paper to be used for the wrapping?| Gold or Pink or Purple|
+|10|What should be the color of machine?| White |
+|11|What colour of paper to be used for the wrapping?| silver |
 |12| How should the chocolate be wrapped ?| According to the algorithms given to it|
 |13| Should the Machine accept chocolate or paper first for wrapping process| First paper and then chocolate|
 |14| What should be the cost of the machine?| It should cost around 4000|
