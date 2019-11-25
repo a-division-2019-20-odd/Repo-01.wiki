@@ -64,6 +64,7 @@
 ![7](https://user-images.githubusercontent.com/54519523/67464508-0ead2680-f661-11e9-993f-37b59ee47b06.jpg)
 ## BILL OF MATERIALS
 ![Screenshot (2)](https://user-images.githubusercontent.com/54519523/67463324-d86ea780-f65e-11e9-9771-88e4111965ed.png)
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/sultaan%20new%20circuit.png)
 ## FLOW CHART
 ![Screenshot (3)](https://user-images.githubusercontent.com/54519523/67463528-37ccb780-f65f-11e9-8b9a-ad869b219560.png)
 
