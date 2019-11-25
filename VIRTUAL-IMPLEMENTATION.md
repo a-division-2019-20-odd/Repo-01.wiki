@@ -72,3 +72,6 @@
 BILL OF MATERIAL OF THE SYSTEM
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-1bom.jpg)
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-2bom.jpg)
+
+MOTOR SIZING
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-2ms.jpg)
