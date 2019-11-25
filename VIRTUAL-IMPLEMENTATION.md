@@ -69,9 +69,13 @@
 ![Screenshot (3)](https://user-images.githubusercontent.com/54519523/67463528-37ccb780-f65f-11e9-8b9a-ad869b219560.png)
 
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/jayeesh%20flow%20chart.png)
+
 BILL OF MATERIAL OF THE SYSTEM
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-1bom.jpg)
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-2bom.jpg)
 
 MOTOR SIZING
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-2ms.jpg)
+
+BATTERY SIZING
+![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-2bs.jpg)
