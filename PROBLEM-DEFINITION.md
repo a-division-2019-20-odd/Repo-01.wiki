@@ -8,7 +8,7 @@
 |2| Whether the machine should be automatic or Semi-automatic?| It should be semi-automatic|
 |3| Should machine be with electricity supply or Fuel-filling?| Electricity supply|
 |4| Whether should be hygiene and neat? | It must be given first priority|
-|5| What shape of chocolates should be inserted?| cyclendrical |
+|5| What shape of chocolates should be inserted?| cylindrical |
 |6| What type of paper should be used?| Foil paper|
 |7| Size of chocolates to be inserted?| It should be of 1x1x1 cms|
 |8| What material should the machine be made up of?| Machine should have fibre finished body|
@@ -25,7 +25,7 @@
 - Machine is semi-automatic.
 - Machine should be hygienic and neat.
 - Machine is to be expexted semi-adjustable between production runs 
-- Shape of chocolates can be inserted are pyramidal, cuboidal and cylindrical.
+- Shape of chocolates can be inserted are cylindrical.
 - Colour of paper to be used for wrapping should be gold, pink or purple.
 
 V.1.2  
