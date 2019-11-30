@@ -83,3 +83,7 @@ BATTERY SIZING
 
 [IPT FILE OF HARSHA](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/harsha%20ipt.rar)
 
+[IPT FILE OF HARSHITKUMAR](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/harshit%20ipt.rar)
+
+
+
