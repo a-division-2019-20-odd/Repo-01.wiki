@@ -87,5 +87,7 @@ BATTERY SIZING
 
 [IPT FILE OF SULTAAN](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/sultaan%20ipt.rar)
 
+[IPT FILE  OF PROTOTYPE](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Assembly2.rar)
+
 
 
