@@ -79,3 +79,7 @@ MOTOR SIZING
 
 BATTERY SIZING
 ![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/25-2bs.jpg)
+
+
+[IPT FILE OF HARSHA](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/harsha%20ipt.rar)
+
